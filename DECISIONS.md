@@ -17,3 +17,10 @@ Trade-off: Every test needs its own threshold, so I have to decide it each time 
 
 Open question: Should some checks count more than others in the score (for example, a wrong question count should matter more than a slightly off level)? To be decided later.
 
+## Decision 3: Test cases are written in YAML files
+
+Decision: Test cases are written as YAML files.
+
+Reason: YAML is easy for humans to read and understand.
+
+Trade-off: A small indentation mistake can break the file, and Python needs a separate library to read YAML (JSON is built in).
