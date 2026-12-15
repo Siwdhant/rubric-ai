@@ -1,0 +1,8 @@
+name: five-fresher-questions
+input: "Give me 5 MERN interview questions for a fresher"
+threshold: 1.0
+checks:
+  - type: count
+    value: 5
+  - type: judge
+    question: "Are the questions level appropriate for a fresher?"
