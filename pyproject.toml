@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rubric-ai"
+version = "0.1.0"
+description = "Test Bench for AI Features, Write tests,run them and find out about cost/latency/quality changes"
+dependencies = ["pyyaml"]
